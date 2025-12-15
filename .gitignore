@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Data (Large files)
+data/sales data-set.csv
+data/stores data-set.csv
+data/Features data set.csv
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
